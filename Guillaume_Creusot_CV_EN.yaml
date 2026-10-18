@@ -2,10 +2,17 @@
 cv:
   name: Guillaume Creusot
   headline: Software Engineer / Tech Lead - AI Integration
-  location: Toulouse, France - Relocating permanently to Malaysia
+  location: Relocating permanently to Malaysia
   social_networks:
     - network: LinkedIn
       username: guillaume-creusot-678237179
+  custom_connections:
+    - placeholder: "Visa: Spouse of Malaysian citizen. Long-Term Social Visit Pass. Work endorsement. No employer sponsor needed."
+      fontawesome_icon: passport
+      url: null
+    - placeholder: "Available from [date]"
+      fontawesome_icon: calendar
+      url: null
   sections:
     Summary:
       - "Software Engineer and Tech Lead with 5 years of experience building and operating production software systems. Leads a team of 3 while remaining hands-on across architecture, implementation, and delivery of AI-enabled features such as agentic chat, document extraction, and form-completion assistants. Seeking hands-on Software Engineer or Tech Lead roles in Malaysia focused on AI-enabled software systems."
@@ -41,13 +48,6 @@ cv:
           - "**Product Development:** Maintained and evolved the internal development module, then drove the most technical customer projects."
           - "**Mentoring:** Regularly helped colleagues unblock technical issues and shared knowledge across the team."
     Projects:
-      - name: Task Scheduling Module
-        date: "2020"
-        location: Avanteam
-        summary: Product module adding a scheduling interface to plan, assign, and drive quality-record workflows without opening each record.
-        highlights:
-          - "Built during internship and evolved since; led to full-time hire"
-          - "Built with .NET, JavaScript, and jQuery; rolled out to multiple customers"
       - name: AI Assistant for Avanteam Solution
         start_date: 2025-10
         end_date: present

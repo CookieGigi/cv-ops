@@ -1,6 +1,6 @@
 # Guillaume Creusot's CV
 
-- Location: Toulouse, France - Relocating permanently to Malaysia
+- Location: Relocating permanently to Malaysia
 - LinkedIn: [guillaume-creusot-678237179](https://linkedin.com/in/guillaume-creusot-678237179)
 
 
@@ -69,20 +69,6 @@ Feb 2020 – Jan 2024
 
 
 # Projects
-## **Task Scheduling Module**
-
-Avanteam
-
-Jan 2020
-
-Product module adding a scheduling interface to plan, assign, and drive quality-record workflows without opening each record.
-
-- Built during internship and evolved since; led to full-time hire
-
-- Built with .NET, JavaScript, and jQuery; rolled out to multiple customers
-
-
-
 ## **AI Assistant for Avanteam Solution**
 
 Avanteam

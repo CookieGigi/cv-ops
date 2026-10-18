@@ -91,8 +91,10 @@
   #headline([Software Engineer \/ Tech Lead - AI Integration])
 
 #connections(
-  [#connection-with-icon("location-dot")[Toulouse, France - Relocating permanently to Malaysia]],
+  [#connection-with-icon("location-dot")[Relocating permanently to Malaysia]],
   [#link("https://linkedin.com/in/guillaume-creusot-678237179", icon: false, if-underline: false, if-color: false)[#connection-with-icon("linkedin")[guillaume-creusot-678237179]]],
+  [#connection-with-icon("passport")[Visa: Spouse of Malaysian citizen. Long-Term Social Visit Pass. Work endorsement. No employer sponsor needed.]],
+  [#connection-with-icon("calendar")[Available from \[date\]]],
 )
 
 
@@ -178,25 +180,6 @@ Software Engineer and Tech Lead with 5 years of experience building and operatin
 )
 
 == Projects
-
-#regular-entry(
-  [
-    #strong[Task Scheduling Module]
-
-    #summary[Product module adding a scheduling interface to plan, assign, and drive quality-record workflows without opening each record.]
-
-    - Built during internship and evolved since; led to full-time hire
-
-    - Built with .NET, JavaScript, and jQuery; rolled out to multiple customers
-
-  ],
-  [
-    Avanteam
-
-    Jan 2020
-
-  ],
-)
 
 #regular-entry(
   [
