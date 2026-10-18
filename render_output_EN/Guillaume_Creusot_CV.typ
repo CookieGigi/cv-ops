@@ -110,13 +110,15 @@ Software Engineer and Tech Lead with 5 years of experience building and operatin
 
     - #strong[Customer Delivery:] Deployed LLM-powered solutions to 10+ customers by integrating them into their Avanteam apps and managing key accounts end-to-end.
 
-    - #strong[AI Platform:] Led development of an AI assistant integrated into Avanteam Solution to help users exploit documentation and quality records, built with Python\/FastAPI, LangChain\/LangGraph, .NET\/React, and Azure Search \/ OVH PostgreSQL.
+    - #strong[AI Platform:] Lead the AI team building agentic assistants integrated into Avanteam Solution, using Python\/FastAPI, LangChain\/LangGraph, .NET\/React, and Azure Search \/ OVH PostgreSQL.
 
     - #strong[Data & Infrastructure:] Migrated AI retrieval from Azure Search Service to France\/EU-based managed PostgreSQL with pgvector and a managed Kubernetes cluster on OVH, keeping customer data in-house with isolated databases per customer.
 
     - #strong[Operations:] Operated a production monitoring stack with centralized logging and alerting across customer deployments.
 
     - #strong[Collaboration:] Tech Lead for a team of 3, balancing \~70\% hands-on engineering with architecture and delivery; partnered with the CTO to drive AI adoption and MCP usage.
+
+    - #strong[Notable projects:] AI Assistant for Avanteam Solution and Unstructured Document Extraction — see Projects section below.
 
   ],
   [
