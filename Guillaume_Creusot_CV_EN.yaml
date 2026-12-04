@@ -2,16 +2,13 @@
 cv:
   name: Guillaume Creusot
   headline: Software Engineer / Tech Lead - AI Integration
-  location: Relocating permanently to Malaysia
+  location: Relocating to Kuala Lumpur, Malaysia
   social_networks:
     - network: LinkedIn
       username: guillaume-creusot-678237179
   custom_connections:
-    - placeholder: "Visa: Spouse of Malaysian citizen. Long-Term Social Visit Pass. Work endorsement. No employer sponsor needed."
+    - placeholder: "Malaysia work authorization. No sponsorship needed."
       fontawesome_icon: passport
-      url: null
-    - placeholder: "Available from [date]"
-      fontawesome_icon: calendar
       url: null
   sections:
     Summary:
@@ -25,26 +22,23 @@ cv:
         highlights:
           - "**Customer Delivery:** Deployed LLM-powered solutions to 10+ customers by integrating them into their Avanteam apps and managing key accounts end-to-end."
           - "**AI Platform:** Lead the AI team building agentic assistants integrated into Avanteam Solution, using Python/FastAPI, LangChain/LangGraph, .NET/React, and Azure Search / OVH PostgreSQL."
-          - "**Data & Infrastructure:** Migrated AI retrieval from Azure Search Service to France/EU-based managed PostgreSQL with pgvector and a managed Kubernetes cluster on OVH, keeping customer data in-house with isolated databases per customer."
+          - "**Data & Infrastructure:** Migrated AI retrieval from Azure Search Service to managed PostgreSQL with pgvector and a managed Kubernetes cluster on OVH, keeping customer data in-house with isolated databases per customer."
           - "**Operations:** Operated a production monitoring stack with centralized logging and alerting across customer deployments."
           - "**Collaboration:** Tech Lead for a team of 3, balancing ~70% hands-on engineering with architecture and delivery; partnered with the CTO to drive AI adoption and MCP usage."
-          - "**Notable projects:** AI Assistant for Avanteam Solution and Unstructured Document Extraction — see Projects section below."
       - company: Personal Travel in Southeast Asia
         position: Career Break
         start_date: 2024-03
         end_date: 2025-10
         highlights:
-          - "**English:** Improved spoken English through full immersion."
-          - "**Software engineering:** Learned Rust and studied local AI/RAG, sharpening functional-programming fundamentals."
-          - "**Culture:** Traveled across Thailand, Cambodia, Indonesia, and Malaysia, where I met my wife."
-          - "**Self-hosting/reproducibility:** Explored self-hosting and IaC with Proxmox, Docker/Podman, k3s, Tailscale, pfSense/OPNsense, Nginx/Caddy/Traefik, Authentik/Authelia, and Ansible; adopted NixOS as my daily driver."
+          - "Traveled Southeast Asia; improved English through full immersion."
+          - "Studied Rust/AI/RAG, adopted NixOS, and built self-hosted home infrastructure."
       - company: Avanteam
         position: .NET Developer
         start_date: 2020-02
         end_date: 2024-01
         location: Toulouse, France
         highlights:
-          - "**Internship:** Joined as an intern and was hired full-time after delivering a task-scheduling module integrated into the Avanteam product."
+          - "**Internship:** Joined as an intern and was hired full-time after delivering a task‑scheduling module integrated into the Avanteam product."
           - "**Project Management:** Led customer projects end-to-end, from specification and architecture through delivery and production run."
           - "**Product Development:** Maintained and evolved the internal development module, then drove the most technical customer projects."
           - "**Mentoring:** Regularly helped colleagues unblock technical issues and shared knowledge across the team."
@@ -91,13 +85,13 @@ cv:
       - label: AI Engineering
         details: Agentic RAG, AI evaluation, unstructured document extraction; agentic coding, LangChain/LangGraph, skill/tool/MCP/ag-ui design, agent UI, AI integration
       - label: Backend
-        details: Python, FastAPI, .NET/ASP.NET, PostgreSQL; Microsoft SQL Server, REST APIs, job queues, asynchronous processing, Git
+        details: Python, FastAPI, .NET/ASP.NET, PostgreSQL, REST APIs, job queues, asynchronous processing, Git
       - label: Frontend
-        details: React, Next.js, Chakra UI
+        details: React, Next.js
       - label: Cloud & Infrastructure
         details: Azure, Linux, Kubernetes, CI/CD, observability (Prometheus, Loki, Grafana); OVH, Docker/Podman, Rancher, NixOS
       - label: Technical Leadership
-        details: System design/architecture, leading and mentoring small teams, code review, product-engineering collaboration
+        details: System design/architecture, leading and mentoring small teams, code review, product and engineering collaboration
     Languages:
       - label: French
         details: Native
@@ -121,6 +115,8 @@ design:
     headline: rgb(0, 79, 144)
     section_titles: rgb(0, 79, 144)
     links: rgb(0, 79, 144)
+  typography:
+    alignment: justified-with-no-hyphenation
   header:
     connections:
       display_urls_instead_of_usernames: false

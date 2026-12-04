@@ -25,7 +25,7 @@
   colors-footer: rgb(128, 128, 128),
   colors-top-note: rgb(128, 128, 128),
   typography-line-spacing: 0.6em,
-  typography-alignment: "justified",
+  typography-alignment: "justified-with-no-hyphenation",
   typography-date-and-location-column-alignment: right,
   typography-font-family-body: "Source Sans 3",
   typography-font-family-name: "Source Sans 3",
@@ -91,10 +91,9 @@
   #headline([Software Engineer \/ Tech Lead - AI Integration])
 
 #connections(
-  [#connection-with-icon("location-dot")[Relocating permanently to Malaysia]],
+  [#connection-with-icon("location-dot")[Relocating to Kuala Lumpur, Malaysia]],
   [#link("https://linkedin.com/in/guillaume-creusot-678237179", icon: false, if-underline: false, if-color: false)[#connection-with-icon("linkedin")[guillaume-creusot-678237179]]],
-  [#connection-with-icon("passport")[Visa: Spouse of Malaysian citizen. Long-Term Social Visit Pass. Work endorsement. No employer sponsor needed.]],
-  [#connection-with-icon("calendar")[Available from \[date\]]],
+  [#connection-with-icon("passport")[Malaysia work authorization. No sponsorship needed.]],
 )
 
 
@@ -112,13 +111,11 @@ Software Engineer and Tech Lead with 5 years of experience building and operatin
 
     - #strong[AI Platform:] Lead the AI team building agentic assistants integrated into Avanteam Solution, using Python\/FastAPI, LangChain\/LangGraph, .NET\/React, and Azure Search \/ OVH PostgreSQL.
 
-    - #strong[Data & Infrastructure:] Migrated AI retrieval from Azure Search Service to France\/EU-based managed PostgreSQL with pgvector and a managed Kubernetes cluster on OVH, keeping customer data in-house with isolated databases per customer.
+    - #strong[Data & Infrastructure:] Migrated AI retrieval from Azure Search Service to managed PostgreSQL with pgvector and a managed Kubernetes cluster on OVH, keeping customer data in-house with isolated databases per customer.
 
     - #strong[Operations:] Operated a production monitoring stack with centralized logging and alerting across customer deployments.
 
     - #strong[Collaboration:] Tech Lead for a team of 3, balancing \~70\% hands-on engineering with architecture and delivery; partnered with the CTO to drive AI adoption and MCP usage.
-
-    - #strong[Notable projects:] AI Assistant for Avanteam Solution and Unstructured Document Extraction — see Projects section below.
 
   ],
   [
@@ -137,13 +134,9 @@ Software Engineer and Tech Lead with 5 years of experience building and operatin
   [
     #strong[Personal Travel in Southeast Asia], Career Break
 
-    - #strong[English:] Improved spoken English through full immersion.
+    - Traveled Southeast Asia; improved English through full immersion.
 
-    - #strong[Software engineering:] Learned Rust and studied local AI\/RAG, sharpening functional-programming fundamentals.
-
-    - #strong[Culture:] Traveled across Thailand, Cambodia, Indonesia, and Malaysia, where I met my wife.
-
-    - #strong[Self-hosting\/reproducibility:] Explored self-hosting and IaC with Proxmox, Docker\/Podman, k3s, Tailscale, pfSense\/OPNsense, Nginx\/Caddy\/Traefik, Authentik\/Authelia, and Ansible; adopted NixOS as my daily driver.
+    - Studied Rust\/AI\/RAG, adopted NixOS, and built self-hosted home infrastructure.
 
   ],
   [
@@ -160,7 +153,7 @@ Software Engineer and Tech Lead with 5 years of experience building and operatin
   [
     #strong[Avanteam], .NET Developer
 
-    - #strong[Internship:] Joined as an intern and was hired full-time after delivering a task-scheduling module integrated into the Avanteam product.
+    - #strong[Internship:] Joined as an intern and was hired full-time after delivering a task‑scheduling module integrated into the Avanteam product.
 
     - #strong[Project Management:] Led customer projects end-to-end, from specification and architecture through delivery and production run.
 
@@ -277,13 +270,13 @@ Software Engineer and Tech Lead with 5 years of experience building and operatin
 
 #strong[AI Engineering:] Agentic RAG, AI evaluation, unstructured document extraction; agentic coding, LangChain\/LangGraph, skill\/tool\/MCP\/ag-ui design, agent UI, AI integration
 
-#strong[Backend:] Python, FastAPI, .NET\/ASP.NET, PostgreSQL; Microsoft SQL Server, REST APIs, job queues, asynchronous processing, Git
+#strong[Backend:] Python, FastAPI, .NET\/ASP.NET, PostgreSQL, REST APIs, job queues, asynchronous processing, Git
 
-#strong[Frontend:] React, Next.js, Chakra UI
+#strong[Frontend:] React, Next.js
 
 #strong[Cloud & Infrastructure:] Azure, Linux, Kubernetes, CI\/CD, observability (Prometheus, Loki, Grafana); OVH, Docker\/Podman, Rancher, NixOS
 
-#strong[Technical Leadership:] System design\/architecture, leading and mentoring small teams, code review, product-engineering collaboration
+#strong[Technical Leadership:] System design\/architecture, leading and mentoring small teams, code review, product and engineering collaboration
 
 == Languages
 

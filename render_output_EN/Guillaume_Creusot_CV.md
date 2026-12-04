@@ -1,6 +1,6 @@
 # Guillaume Creusot's CV
 
-- Location: Relocating permanently to Malaysia
+- Location: Relocating to Kuala Lumpur, Malaysia
 - LinkedIn: [guillaume-creusot-678237179](https://linkedin.com/in/guillaume-creusot-678237179)
 
 
@@ -22,13 +22,11 @@ Oct 2025 – present
 
 - **AI Platform:** Lead the AI team building agentic assistants integrated into Avanteam Solution, using Python/FastAPI, LangChain/LangGraph, .NET/React, and Azure Search / OVH PostgreSQL.
 
-- **Data & Infrastructure:** Migrated AI retrieval from Azure Search Service to France/EU-based managed PostgreSQL with pgvector and a managed Kubernetes cluster on OVH, keeping customer data in-house with isolated databases per customer.
+- **Data & Infrastructure:** Migrated AI retrieval from Azure Search Service to managed PostgreSQL with pgvector and a managed Kubernetes cluster on OVH, keeping customer data in-house with isolated databases per customer.
 
 - **Operations:** Operated a production monitoring stack with centralized logging and alerting across customer deployments.
 
 - **Collaboration:** Tech Lead for a team of 3, balancing ~70% hands-on engineering with architecture and delivery; partnered with the CTO to drive AI adoption and MCP usage.
-
-- **Notable projects:** AI Assistant for Avanteam Solution and Unstructured Document Extraction — see Projects section below.
 
 
 
@@ -40,13 +38,9 @@ Mar 2024 – Oct 2025
 
 1 year 8 months
 
-- **English:** Improved spoken English through full immersion.
+- Traveled Southeast Asia; improved English through full immersion.
 
-- **Software engineering:** Learned Rust and studied local AI/RAG, sharpening functional-programming fundamentals.
-
-- **Culture:** Traveled across Thailand, Cambodia, Indonesia, and Malaysia, where I met my wife.
-
-- **Self-hosting/reproducibility:** Explored self-hosting and IaC with Proxmox, Docker/Podman, k3s, Tailscale, pfSense/OPNsense, Nginx/Caddy/Traefik, Authentik/Authelia, and Ansible; adopted NixOS as my daily driver.
+- Studied Rust/AI/RAG, adopted NixOS, and built self-hosted home infrastructure.
 
 
 
@@ -60,7 +54,7 @@ Feb 2020 – Jan 2024
 
 4 years
 
-- **Internship:** Joined as an intern and was hired full-time after delivering a task-scheduling module integrated into the Avanteam product.
+- **Internship:** Joined as an intern and was hired full-time after delivering a task‑scheduling module integrated into the Avanteam product.
 
 - **Project Management:** Led customer projects end-to-end, from specification and architecture through delivery and production run.
 
@@ -145,13 +139,13 @@ Metz, France
 # Skills
 **AI Engineering:** Agentic RAG, AI evaluation, unstructured document extraction; agentic coding, LangChain/LangGraph, skill/tool/MCP/ag-ui design, agent UI, AI integration
 
-**Backend:** Python, FastAPI, .NET/ASP.NET, PostgreSQL; Microsoft SQL Server, REST APIs, job queues, asynchronous processing, Git
+**Backend:** Python, FastAPI, .NET/ASP.NET, PostgreSQL, REST APIs, job queues, asynchronous processing, Git
 
-**Frontend:** React, Next.js, Chakra UI
+**Frontend:** React, Next.js
 
 **Cloud & Infrastructure:** Azure, Linux, Kubernetes, CI/CD, observability (Prometheus, Loki, Grafana); OVH, Docker/Podman, Rancher, NixOS
 
-**Technical Leadership:** System design/architecture, leading and mentoring small teams, code review, product-engineering collaboration
+**Technical Leadership:** System design/architecture, leading and mentoring small teams, code review, product and engineering collaboration
 
 # Languages
 **French:** Native
